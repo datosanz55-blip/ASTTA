@@ -1043,6 +1043,23 @@ html[data-mode="supplier"] .pd__price b { color: var(--accent-ink); }
   display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap;
   font-size: 13px; color: var(--muted);
 }
+.foot__social {
+  display: flex; flex-wrap: wrap; gap: 8px; max-width: 100%;
+}
+.foot__social a {
+  display: inline-flex; align-items: center; gap: 9px;
+  min-height: 46px; padding: 5px 13px 5px 5px;
+  border: 1px solid var(--line); border-radius: 999px;
+  background: var(--surface); color: var(--ink);
+  font-weight: 600; text-decoration: none;
+}
+.foot__social-icon {
+  display: grid; place-items: center; flex: 0 0 34px; height: 34px;
+  border-radius: 50%; background: var(--lime); color: var(--on-lime);
+}
+.foot__social-icon svg { width: 18px; height: 18px; fill: currentColor; }
+.foot__social a:hover { border-color: var(--lime); }
+.foot__social a:focus-visible { outline: 2px solid var(--accent-ink); outline-offset: 3px; }
 .toast {
   position: fixed; z-index: 60; left: 50%; transform: translateX(-50%);
   bottom: calc(var(--tabbar-h) + 14px + env(safe-area-inset-bottom, 0px));
